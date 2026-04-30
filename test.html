@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VIBGYOR</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+/* NAVBAR */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 60px;
+background:#efefef;
+}
+
+.logo{
+font-size:26px;
+color:#8c8cf5;
+font-weight:bold;
+}
+
+nav{
+background:#ddd;
+padding:8px 20px;
+border-radius:25px;
+}
+
+nav a{
+margin:0 10px;
+text-decoration:none;
+color:#333;
+font-size:14px;
+}
+
+.nav-btn button{
+padding:10px 22px;
+border:none;
+border-radius:25px;
+cursor:pointer;
+margin-left:10px;
+}
+
+.signup{
+background:#5b63ff;
+color:white;
+}
+
+.signin{
+background:#b8b8d9;
+color:white;
+}
+
+/* HERO SECTION */
+
+.hero-section{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:80px;
+background:#cfd0f5;
+
+}
+
+/* LEFT SIDE */
+
+
+.offer{
+color:#00c853;
+margin-bottom:20px;
+}
+
+.left h1{
+font-size:42px;
+margin-bottom:15px;
+}
+
+.desc{
+color:#444;
+margin-bottom:25px;
+}
+
+/* SEARCH BAR */
+
+.search{
+display:flex;
+background:white;
+border-radius:30px;
+overflow:hidden;
+width:330px;
+margin-bottom:20px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.search input{
+border:none;
+padding:14px;
+flex:1;
+outline:none;
+}
+
+.search button{
+background:#8c63ff;
+border:none;
+color:white;
+padding:12px 20px;
+cursor:pointer;
+}
+
+/* FEATURES */
+
+.features span{
+margin-right:25px;
+color:#444;
+}
+
+/* RIGHT HERO DESIGN */
+
+.right{
+position:relative;
+width:500px;
+height:380px;
+display:flex;
+align-items:flex-end; 
+bottom: -100px;  /* keeps card at bottom */
+}
+
+/* TILTED CARD */
+
+.tilt-card{
+width:550px;
+height:420px;
+background:linear-gradient(135deg,#88a9ff,#5472a9);
+border-radius:70px;
+transform:rotate(-8deg);
+overflow:hidden;
+position: absolute;
+bottom:0;      /* aligns with bottom blur line */
+right:20px;
+align-items: flex-end;
+}
+
+.tilt-card img{
+width:100%;
+position:absolute;
+right: -20px;
+bottom:-3px;;
+transform:rotate(10deg);
+}
+
+/* COURSE CARD */
+
+.course-card{
+position:absolute;
+left:-80px;      /* distance from left side of tilt card */
+top: 10px;    /* distance from bottom edge of tilt card */
+background:white;
+padding:10px 15px;
+border-radius:20px;
+display:flex;
+align-items:center;
+gap:10px;
+font-size:13px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+width: 240px;
+height: 6cqmin;
+}
+
+/* STUDENT CARD */
+
+.student-card{
+position:absolute;
+right:-40px;
+top:-70px;
+background:#e6e3e3;
+padding:20px;
+border-radius:35px;
+text-align:center;
+width:100x;
+height: 180px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.student-card p{
+font-size:14px;
+margin-bottom:15px;
+}
+
+/* BARS */
+
+.bars{
+display:flex;
+justify-content:space-between;
+align-items:flex-end;
+height:90px;
+}
+
+.bars span{
+width:10px;
+border-radius:10px;
+}
+
+.b1{height:60px;background:#22b8cf;}
+.b2{height:40px;background:#b620ff;}
+.b3{height:80px;background:#ffd500;}
+.b4{height:70px;background:#0cc15c;}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">VIBGYOR</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Courses</a>
+<a href="#">Mentor</a>
+<a href="#">Group</a>
+<a href="#">Testimonial</a>
+<a href="#">Docs</a>
+</nav>
+
+<div class="nav-btn">
+<button class="signup">Sign up</button>
+<button class="signin">Sign in</button>
+</div>
+
+</header>
+
+
+<section class="hero-section">
+
+<div class="left">
+
+<p class="offer">✔ Get 30% off on first enroll</p>
+
+<h1>Advance your skill <br> with us</h1>
+
+<p class="desc">
+Build skills our course and mentor from world-class companies.
+</p>
+
+<div class="search">
+<input type="text" placeholder="search courses...">
+<button>🔍</button>
+</div>
+
+<div class="features">
+<span>✔ Flexible</span>
+<span>✔ Community</span>
+<span>✔ Learning path</span>
+</div>
+
+</div>
+
+
+<div class="right">
+
+<div class="tilt-card">
+<img src="back.png" alt="students">
+</div>
+
+
+<div class="course-cardalingn">
+<div class="course-card">
+📘
+<div>
+<b>50+</b><br>
+Available courses
+</div>
+</div>
+
+</div>
+
+<div class="student-card">
+
+<p>NO OF STUDENTS</p>
+
+<div class="bars">
+<span class="b1"></span>
+<span class="b2"></span>
+<span class="b3"></span>
+<span class="b4"></span>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+</body>
+</html>

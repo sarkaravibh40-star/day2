@@ -1,0 +1,73 @@
+#main{
+    display: flex;
+   align-items: center;
+   justify-content: space-between;
+}
+
+.logo{
+    margin-left: 50px;
+    font-size: xx-large;
+    font-family: 'Allerta Stencil', sans-serif;
+    color: rgb(182, 182, 248);
+}
+#main a{
+    text-decoration: none;
+    margin: 0 10px;
+
+}
+
+#main button{
+    margin-right: 30px;
+}
+
+.fornt{
+    margin-top: 40px;
+    background-color: lavender;
+    width: 1515px;
+    height: 630px;
+}
+
+.overlap{
+    background-color: rgb(44, 44, 46);
+    width: 1515px;
+    height: 630px;
+    opacity: 5%;
+
+}
+.bt1{
+    background-color: rgb(198, 198, 243);
+    height: 50px;
+    width: 100px;
+    font-size: 20px;
+    color: aliceblue;
+    border-color: transparent;
+    border-radius: 30px;
+}
+
+.bt2{
+    background-color: rgb(226, 226, 254);
+    height: 50px;
+    width: 100px;
+    font-size: 20px;
+    color: rgb(247, 249, 251);
+    border-color: transparent;
+    border-radius: 30px;
+}
+
+.p1{color:rgb(111, 160, 36) ;
+margin-top: 40px;
+}
+
+ 
+ img{ 
+    width: 20px;
+    height: 20px;
+    margin-left: 10px;
+    margin-top: 40px;
+}
+.line1{ display: flex;
+   align-items: center;
+   gap: 10px;
+   
+ }
+
